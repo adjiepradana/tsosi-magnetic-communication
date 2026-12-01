@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soul of Speaking for Magnetic Communication — The Soul of Speaking Indonesia</title>
+  <meta
+    name="description"
+    content="Ubah Cara Bicaramu, Jika Ingin Mengubah Hidupmu. Workshop Soul of Speaking for Magnetic Communication dengan teknik khusus 5M dan 3T. 19–20 Desember 2026 di Swiss-Belhotel Pondok Indah, Jakarta."
+  />
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0e090d',
+            charcoal: '#171016',
+            plum: {
+              50: '#fdf2f7',
+              100: '#fce7f1',
+              400: '#d85c94',
+              500: '#b52f6d',
+              600: '#911b54',
+              700: '#761444',
+              800: '#580e33',
+              900: '#3b0922',
+            },
+            champagne: {
+              200: '#f3dfc8',
+              300: '#e7c6a0',
+              400: '#d4a373',
+              500: '#bd8752',
+            },
+            ivory: '#faf7f4',
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-obsidian text-ivory selection:bg-plum-600 selection:text-white">
+
+  <!-- Sticky Navigation -->
+  <header id="navbar" class="fixed inset-x-0 top-0 z-50 transition-all duration-300 border-b border-transparent">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="#hero" class="flex items-center gap-3 group">
+        <div class="relative h-10 w-10 sm:h-11 sm:w-11 overflow-hidden rounded-full bg-white p-0.5 ring-2 ring-champagne-400/50 transition-transform duration-300 group-hover:scale-105">
+          <img
+            src="assets/logo.jpg"
+            alt="Logo The Soul of Speaking Indonesia"
+            class="h-full w-full rounded-full object-cover"
+          />
+        </div>
+        <div class="leading-tight">
+          <span class="block text-xs font-semibold uppercase tracking-[0.2em] text-champagne-300">
+            The Soul of Speaking
+          </span>
+          <span class="block font-display text-sm sm:text-base font-semibold text-white">
+            Indonesia
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-white/80">
+        <a href="#refleksi" class="nav-link hover:text-champagne-300 transition-colors">Mengapa Ini Terjadi</a>
+        <a href="#metode" class="nav-link hover:text-champagne-300 transition-colors">Teknik 5M &amp; 3T</a>
+        <a href="#kemampuan" class="nav-link hover:text-champagne-300 transition-colors">Materi &amp; Manfaat</a>
+        <a href="#jadwal" class="nav-link hover:text-champagne-300 transition-colors">Jadwal &amp; Investasi</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a
+          href="#daftar"
+          class="hidden sm:inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-plum-600 to-plum-500 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-plum-600/30 transition-all duration-300 hover:brightness-110 hover:-translate-y-0.5"
+        >
+          <span>Daftar Sekarang</span>
+          <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+          </svg>
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button
+          id="menu-toggle"
+          type="button"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          class="inline-flex md:hidden items-center justify-center rounded-xl border border-white/15 bg-white/5 p-2.5 text-white hover:bg-white/10 transition-colors"
+        >
+          <svg id="icon-open" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="hidden h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-white/10 bg-charcoal/95 backdrop-blur-xl">
+      <div class="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-4">
+        <a href="#refleksi" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-medium text-white/85 hover:bg-white/5 hover:text-champagne-300">Mengapa Ini Terjadi</a>
+        <a href="#metode" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-medium text-white/85 hover:bg-white/5 hover:text-champagne-300">Teknik 5M &amp; 3T</a>
+        <a href="#kemampuan" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-medium text-white/85 hover:bg-white/5 hover:text-champagne-300">Materi &amp; Manfaat</a>
+        <a href="#jadwal" class="mobile-nav-link rounded-xl px-4 py-3 text-sm font-medium text-white/85 hover:bg-white/5 hover:text-champagne-300">Jadwal &amp; Investasi</a>
+        <a
+          href="#daftar"
+          class="mobile-nav-link mt-2 inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-plum-600 to-plum-500 px-5 py-3 text-sm font-semibold text-white"
+        >
+          Daftar Workshop Sekarang
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="relative min-h-screen flex items-center pt-28 pb-20 sm:pt-32 sm:pb-28 hero-spotlight overflow-hidden">
+      <!-- Subtle decorative grid & orbs -->
+      <div class="pointer-events-none absolute inset-0 opacity-20" style="background-image: radial-gradient(rgba(255,255,255,0.12) 1px, transparent 1px); background-size: 32px 32px;"></div>
+
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 w-full">
+        <div class="grid items-center gap-12 lg:grid-cols-12">
+          <!-- Hero Left Copy -->
+          <div class="lg:col-span-7 text-center lg:text-left">
+            <div class="reveal inline-flex items-center gap-2.5 rounded-full border border-champagne-400/30 bg-plum-900/50 px-4 py-1.5 text-xs sm:text-sm font-medium text-champagne-200 backdrop-blur-md">
+              <span class="inline-block h-2 w-2 rounded-full bg-champagne-400 animate-pulse"></span>
+              <span>Workshop Eksklusif • 19–20 Desember 2026 • Jakarta</span>
+            </div>
+
+            <p class="reveal reveal-delay-1 mt-6 text-xs sm:text-sm font-bold uppercase tracking-[0.28em] text-champagne-400">
+              Soul of Speaking For
+            </p>
+
+            <h1 class="reveal reveal-delay-1 mt-2 font-display text-4xl sm:text-5xl lg:text-6xl xl:text-[4.1rem] font-bold leading-[1.08] tracking-tight text-white">
+              MAGNETIC
+              <span class="block bg-gradient-to-r from-champagne-200 via-champagne-400 to-plum-400 bg-clip-text text-transparent">
+                COMMUNICATION
+              </span>
+            </h1>
+
+            <p class="reveal reveal-delay-2 mt-6 font-display italic text-xl sm:text-2xl lg:text-[1.7rem] text-champagne-200/95 leading-snug">
+              “Ubah Cara Bicaramu, Jika Ingin Mengubah Hidupmu.”
+            </p>
+
+            <p class="reveal reveal-delay-2 mt-5 max-w-2xl mx-auto lg:mx-0 text-base sm:text-lg text-white/75 leading-relaxed">
+              Kuasai seni berbicara yang penuh <strong class="text-white font-semibold">Rasa</strong>, kharisma,
+              kekuatan suara, emosi, serta komunikasi nonverbal dengan teknik khusus
+              <span class="text-champagne-300 font-semibold">5M &amp; 3T</span> — baik saat berpidato dengan teks,
+              spontan di atas panggung, maupun dalam komunikasi sehari-hari.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="reveal reveal-delay-3 mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+              <a
+                href="#daftar"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-3 rounded-full bg-gradient-to-r from-plum-600 via-plum-500 to-plum-600 px-8 py-4 text-base font-bold text-white shadow-xl shadow-plum-600/35 transition-all duration-300 hover:scale-[1.02] hover:brightness-110"
+              >
+                <span>Amankan Kursi Anda</span>
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+              </a>
+              <a
+                href="#refleksi"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-white/5 px-7 py-4 text-base font-semibold text-white/90 backdrop-blur-sm transition-all duration-300 hover:bg-white/10 hover:border-champagne-400/50"
+              >
+                <span>Pelajari Workshop</span>
+              </a>
+            </div>
+
+            <!-- Event Key Info Strip -->
+            <div class="reveal reveal-delay-4 mt-10 grid grid-cols-1 sm:grid-cols-3 gap-3 text-left">
+              <div class="rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-3.5">
+                <p class="text-[11px] font-semibold uppercase tracking-wider text-champagne-400">Tanggal &amp; Waktu</p>
+                <p class="mt-1 text-sm font-semibold text-white">19–20 Des 2026</p>
+                <p class="text-xs text-white/60">08.30–17.30 WIB</p>
+              </div>
+              <div class="rounded-2xl border border-white/10 bg-white/[0.03] px-4 py-3.5">
+                <p class="text-[11px] font-semibold uppercase tracking-wider text-champagne-400">Lokasi</p>
+                <p class="mt-1 text-sm font-semibold text-white">Swiss-Belhotel</p>
+                <p class="text-xs text-white/60">Pondok Indah, Jakarta</p>
+              </div>
+              <div class="rounded-2xl border border-champagne-400/25 bg-plum-900/25 px-4 py-3.5">
+                <p class="text-[11px] font-semibold uppercase tracking-wider text-champagne-300">Investasi</p>
+                <p class="mt-1 text-sm font-bold text-champagne-200">Rp3.690.000</p>
+                <p class="text-xs text-white/60">2 Hari Intensif</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Right Visual Focal Card -->
+          <div class="lg:col-span-5 reveal reveal-delay-2">
+            <div class="relative mx-auto max-w-md">
+              <!-- Outer halo glow -->
+              <div class="absolute -inset-4 rounded-[2.5rem] bg-gradient-to-tr from-plum-600/35 via-plum-500/10 to-champagne-400/25 blur-2xl"></div>
+
+              <div class="relative rounded-[2rem] border border-white/15 bg-gradient-to-b from-charcoal/95 to-obsidian/95 p-7 sm:p-9 plum-glow">
+                <!-- Emblem with animated pulse -->
+                <div class="relative mx-auto flex h-36 w-36 sm:h-40 sm:w-40 items-center justify-center">
+                  <span class="magnetic-ring absolute inset-0 rounded-full border-2 border-champagne-400/40"></span>
+                  <div class="relative h-32 w-32 sm:h-36 sm:w-36 overflow-hidden rounded-full bg-white p-1 shadow-2xl ring-4 ring-plum-600/40">
+                    <img
+                      src="assets/logo.jpg"
+                      alt="The Soul of Speaking Indonesia"
+                      class="h-full w-full rounded-full object-cover"
+                    />
+                  </div>
+                </div>
+
+                <!-- Acoustic Voice Wave Visualizer -->
+                <div class="mt-7 flex items-center justify-center gap-1.5 h-10" aria-hidden="true">
+                  <span class="voice-bar h-3 w-1 rounded-full bg-plum-400"></span>
+                  <span class="voice-bar h-6 w-1 rounded-full bg-champagne-400"></span>
+                  <span class="voice-bar h-9 w-1 rounded-full bg-plum-500"></span>
+                  <span class="voice-bar h-5 w-1 rounded-full bg-champagne-300"></span>
+                  <span class="voice-bar h-10 w-1 rounded-full bg-plum-400"></span>
+                  <span class="voice-bar h-7 w-1 rounded-full bg-champagne-400"></span>
+                  <span class="voice-bar h-10 w-1 rounded-full bg-white/80"></span>
+                  <span class="voice-bar h-6 w-1 rounded-full bg-champagne-300"></span>
+                  <span class="voice-bar h-9 w-1 rounded-full bg-plum-500"></span>
+                  <span class="voice-bar h-4 w-1 rounded-full bg-champagne-400"></span>
+                  <span class="voice-bar h-8 w-1 rounded-full bg-plum-400"></span>
+                  <span class="voice-bar h-5 w-1 rounded-full bg-champagne-300"></span>
+                  <span class="voice-bar h-3 w-1 rounded-full bg-plum-400"></span>
+                </div>
+
+                <div class="mt-5 text-center">
+                  <p class="text-xs font-semibold uppercase tracking-[0.22em] text-champagne-300">
+                    Menuju Workshop
+                  </p>
+                  <p class="mt-1 font-display text-lg font-semibold text-white">
+                    19–20 Desember 2026
+                  </p>
+                </div>
+
+                <!-- Live JS Countdown -->
+                <div id="countdown" class="mt-5 grid grid-cols-4 gap-2 text-center">
+                  <div class="rounded-xl border border-white/10 bg-white/[0.04] py-2.5">
+                    <span id="cd-days" class="block font-display text-xl sm:text-2xl font-bold text-white">--</span>
+                    <span class="text-[10px] uppercase tracking-wider text-white/55">Hari</span>
+                  </div>
+                  <div class="rounded-xl border border-white/10 bg-white/[0.04] py-2.5">
+                    <span id="cd-hours" class="block font-display text-xl sm:text-2xl font-bold text-white">--</span>
+                    <span class="text-[10px] uppercase tracking-wider text-white/55">Jam</span>
+                  </div>
+                  <div class="rounded-xl border border-white/10 bg-white/[0.04] py-2.5">
+                    <span id="cd-mins" class="block font-display text-xl sm:text-2xl font-bold text-white">--</span>
+                    <span class="text-[10px] uppercase tracking-wider text-white/55">Menit</span>
+                  </div>
+                  <div class="rounded-xl border border-white/10 bg-white/[0.04] py-2.5">
+                    <span id="cd-secs" class="block font-display text-xl sm:text-2xl font-bold text-champagne-300">--</span>
+                    <span class="text-[10px] uppercase tracking-wider text-white/55">Detik</span>
+                  </div>
+                </div>
+
+                <div class="mt-6 pt-5 border-t border-white/10 flex items-center justify-between text-xs text-white/70">
+                  <span>Metode Khusus</span>
+                  <span class="font-semibold text-champagne-300">Teknik 5M &amp; 3T</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAIN POINTS & INSIGHT SECTION (Light Editorial Contrast Section) -->
+    <section id="refleksi" class="relative bg-ivory text-obsidian py-20 sm:py-28">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-3xl text-center reveal">
+          <span class="inline-block rounded-full bg-plum-600/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-plum-700">
+            Refleksi Diri
+          </span>
+          <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-obsidian">
+            Pernahkah Anda Mengalami Situasi Ini?
+          </h2>
+          <p class="mt-4 text-base sm:text-lg text-obsidian/70">
+            Banyak orang pintar dan punya gagasan hebat, namun kalah di momen krusial saat harus berdiri dan berbicara di hadapan orang lain.
+          </p>
+        </div>
+
+        <!-- 3 Pain Point Cards -->
+        <div class="mt-14 grid gap-6 lg:grid-cols-3">
+          <!-- Card 1 -->
+          <article class="reveal reveal-delay-1 group relative rounded-3xl border border-obsidian/10 bg-white p-7 sm:p-8 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-plum-600/30">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-plum-600/10 text-plum-700 transition-colors group-hover:bg-plum-600 group-hover:text-white">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z" />
+                </svg>
+              </span>
+              <span class="font-display text-3xl font-bold text-obsidian/10 group-hover:text-plum-600/25 transition-colors">01</span>
+            </div>
+            <h3 class="mt-6 font-display text-xl font-bold text-obsidian">
+              Sambutan Mendadak
+            </h3>
+            <p class="mt-3 text-obsidian/75 leading-relaxed">
+              Pernahkah Anda tiba-tiba diminta memberikan sambutan atau berpidato? Apa yang Anda rasakan?
+              <strong class="text-plum-700 font-semibold">Bingung dan panik</strong> mesti ngomong apa?
+            </p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="reveal reveal-delay-2 group relative rounded-3xl border border-obsidian/10 bg-white p-7 sm:p-8 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-plum-600/30">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-plum-600/10 text-plum-700 transition-colors group-hover:bg-plum-600 group-hover:text-white">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z" />
+                </svg>
+              </span>
+              <span class="font-display text-3xl font-bold text-obsidian/10 group-hover:text-plum-600/25 transition-colors">02</span>
+            </div>
+            <h3 class="mt-6 font-display text-xl font-bold text-obsidian">
+              Mendadak Blank di Mikrofon
+            </h3>
+            <p class="mt-3 text-obsidian/75 leading-relaxed">
+              Atau Anda sudah begitu percaya diri siap untuk kasih sambutan. Tapi begitu berdiri di depan mikrofon,
+              <strong class="text-plum-700 font-semibold">tiba-tiba blank</strong>. Kalimat jadi berantakan. Bahkan, bingung mau bicara apa lagi.
+            </p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="reveal reveal-delay-3 group relative rounded-3xl border border-obsidian/10 bg-white p-7 sm:p-8 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-plum-600/30">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-plum-600/10 text-plum-700 transition-colors group-hover:bg-plum-600 group-hover:text-white">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+                </svg>
+              </span>
+              <span class="font-display text-3xl font-bold text-obsidian/10 group-hover:text-plum-600/25 transition-colors">03</span>
+            </div>
+            <h3 class="mt-6 font-display text-xl font-bold text-obsidian">
+              Terpaku pada Teks
+            </h3>
+            <p class="mt-3 text-obsidian/75 leading-relaxed">
+              Mungkin Anda pernah berpidato sambil membaca teks? Saking asiknya membaca naskah, Anda lupa berinteraksi dengan pendengar.
+              Akibatnya pidato yang pendek menjadi terasa lama karena <strong class="text-plum-700 font-semibold">kehilangan rasa</strong>.
+            </p>
+          </article>
+        </div>
+
+        <!-- Contrast & Core Insight Block -->
+        <div class="reveal mt-12 overflow-hidden rounded-[2rem] bg-gradient-to-br from-plum-900 via-plum-800 to-obsidian text-white shadow-2xl">
+          <div class="grid lg:grid-cols-12 items-center">
+            <div class="lg:col-span-7 p-8 sm:p-12">
+              <p class="text-xs font-bold uppercase tracking-[0.22em] text-champagne-300">
+                Fenomena Komunikasi
+              </p>
+              <h3 class="mt-3 font-display text-2xl sm:text-3xl font-bold leading-snug">
+                Kenapa Ada yang Baru Mulai Orasi, Semua Langsung Terpikat?
+              </h3>
+              <p class="mt-4 text-white/80 leading-relaxed text-base sm:text-lg">
+                Atau Anda pernah melihat, ada seseorang dia baru mulai orasi, tetapi semua tertarik mendengarkan?
+                Sementara ada juga yang bicara panjang lebar, namun tidak seorang pun benar-benar memperhatikan.
+                <span class="text-champagne-200 font-semibold">Kenapa bisa begitu?</span>
+              </p>
+
+              <blockquote class="mt-6 border-l-4 border-champagne-400 pl-5 py-1">
+                <p class="font-display italic text-xl sm:text-2xl text-champagne-200 leading-relaxed">
+                  “Karena orang tidak hanya mendengar kata-kata kita. Mereka juga menangkap suara, ekspresi, emosi, dan bahasa tubuh kita.”
+                </p>
+              </blockquote>
+            </div>
+
+            <!-- 4 Magnetic Signals Visual -->
+            <div class="lg:col-span-5 bg-black/25 p-8 sm:p-10 h-full flex flex-col justify-center border-t lg:border-t-0 lg:border-l border-white/10">
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-champagne-300 mb-5">
+                4 Elemen yang Ditangkap Audiens
+              </p>
+              <div class="grid grid-cols-2 gap-3.5">
+                <div class="rounded-2xl border border-white/10 bg-white/[0.06] p-4">
+                  <div class="text-champagne-300 mb-2">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
+                    </svg>
+                  </div>
+                  <p class="font-semibold text-white">Suara</p>
+                  <p class="text-xs text-white/65 mt-0.5">Bobot, nada &amp; dinamika</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/[0.06] p-4">
+                  <div class="text-champagne-300 mb-2">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15.182 15.182a4.5 4.5 0 01-6.364 0M21 12a9 9 0 11-18 0 9 9 0 0118 0zM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75 9.168 9 9.375 9s.375.336.375.75zm-.375 0h.008v.015h-.008V9.75zm5.625 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75zm-.375 0h.008v.015h-.008V9.75z" />
+                    </svg>
+                  </div>
+                  <p class="font-semibold text-white">Ekspresi</p>
+                  <p class="text-xs text-white/65 mt-0.5">Ketulusan &amp; daya tarik</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/[0.06] p-4">
+                  <div class="text-champagne-300 mb-2">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                  </div>
+                  <p class="font-semibold text-white">Emosi</p>
+                  <p class="text-xs text-white/65 mt-0.5">Rasa di setiap kata</p>
+                </div>
+                <div class="rounded-2xl border border-white/10 bg-white/[0.06] p-4">
+                  <div class="text-champagne-300 mb-2">
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+                    </svg>
+                  </div>
+                  <p class="font-semibold text-white">Bahasa Tubuh</p>
+                  <p class="text-xs text-white/65 mt-0.5">Kharisma &amp; pengaruh</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOLUTION & SIGNATURE 5M + 3T METHOD -->
+    <section id="metode" class="relative bg-obsidian py-20 sm:py-28 overflow-hidden">
+      <div class="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 h-96 w-[44rem] rounded-full bg-plum-600/15 blur-3xl"></div>
+
+      <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-12 lg:grid-cols-12 items-center">
+          <div class="lg:col-span-6 reveal">
+            <span class="inline-block rounded-full border border-champagne-400/30 bg-plum-900/40 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-champagne-300">
+              Solusi &amp; Metodologi
+            </span>
+            <h2 class="mt-5 font-display text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-white">
+              Saatnya Bergabung dalam Workshop
+              <span class="text-champagne-300">Soul of Speaking for Magnetic Communication</span>
+            </h2>
+            <p class="mt-5 text-base sm:text-lg text-white/80 leading-relaxed">
+              Jika Anda ingin menjadi pembicara berkharisma dan didengar kata-katanya, workshop intensif ini dirancang khusus untuk menggali potensi komunikasi terdalam Anda.
+            </p>
+            <p class="mt-4 text-base sm:text-lg text-white/80 leading-relaxed">
+              Hasilnya, saat berpidato dengan teks maupun spontan, <strong class="text-white">Anda tidak akan pernah kehilangan ide dan kata-kata lagi.</strong>
+            </p>
+            <p class="mt-4 text-base sm:text-lg text-white/80 leading-relaxed">
+              Dan Anda akan menjadi <strong class="text-champagne-200">orator ulung yang berkharisma</strong>, karena kata-kata Anda penuh <em class="text-champagne-300">Rasa</em> dan kaya makna — bukan sekadar bunyi kata. Anda juga akan belajar mengolah suara, emosi, dan ekspresi agar komunikasi Anda lebih memikat dan berpengaruh.
+            </p>
+          </div>
+
+          <div class="lg:col-span-6 reveal reveal-delay-2">
+            <div class="grid gap-5 sm:grid-cols-2">
+              <!-- Teknik 5M & 3T Card -->
+              <div class="sm:col-span-2 rounded-3xl border border-champagne-400/30 bg-gradient-to-br from-plum-800/50 via-charcoal to-obsidian p-7 sm:p-8 plum-glow">
+                <div class="flex flex-wrap items-center justify-between gap-4">
+                  <div>
+                    <p class="text-xs font-bold uppercase tracking-[0.22em] text-champagne-300">
+                      Metode Eksklusif
+                    </p>
+                    <h3 class="mt-1 font-display text-2xl sm:text-3xl font-bold text-white">
+                      Teknik Khusus 5M &amp; 3T
+                    </h3>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="rounded-xl border border-champagne-400/40 bg-plum-600/40 px-4 py-2 font-display text-xl font-bold text-champagne-200">5M</span>
+                    <span class="text-champagne-400 font-bold">&amp;</span>
+                    <span class="rounded-xl border border-champagne-400/40 bg-plum-600/40 px-4 py-2 font-display text-xl font-bold text-champagne-200">3T</span>
+                  </div>
+                </div>
+                <p class="mt-4 text-sm sm:text-base text-white/80 leading-relaxed">
+                  Menggunakan teknik khusus <strong class="text-white">5M dan 3T</strong>, potensi Anda akan digali secara mendalam agar alur berpikir, penguasaan panggung, dan penyampaian pesan mengalir alami tanpa takut kehabisan kata.
+                </p>
+              </div>
+
+              <!-- Outcome 1 -->
+              <div class="rounded-3xl border border-white/10 card-glass p-6 transition-colors hover:border-champagne-400/40">
+                <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-plum-600/25 text-champagne-300">
+                  <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+                  </svg>
+                </div>
+                <h4 class="mt-4 font-display text-lg font-bold text-white">Spontan &amp; Dengan Teks</h4>
+                <p class="mt-2 text-sm text-white/70 leading-relaxed">
+                  Siap tampil memukau dalam sambutan mendadak maupun pidato bernaskah tanpa kaku dan tanpa kehilangan koneksi dengan audiens.
+                </p>
+              </div>
+
+              <!-- Outcome 2 -->
+              <div class="rounded-3xl border border-white/10 card-glass p-6 transition-colors hover:border-champagne-400/40">
+                <div class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-plum-600/25 text-champagne-300">
+                  <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z" />
+                  </svg>
+                </div>
+                <h4 class="mt-4 font-display text-lg font-bold text-white">Penuh Rasa &amp; Kaya Makna</h4>
+                <p class="mt-2 text-sm text-white/70 leading-relaxed">
+                  Setiap kalimat yang keluar bukan sekadar bunyi kata, melainkan bergetar dengan emosi, suara, dan ekspresi yang menggugah.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 KEY CAPABILITIES ("ANDA PUN AKAN DIBEKALI KEMAMPUAN") -->
+    <section id="kemampuan" class="relative bg-charcoal py-20 sm:py-28 border-y border-white/10">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-3xl text-center reveal">
+          <span class="inline-block rounded-full border border-champagne-400/30 bg-plum-900/40 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-champagne-300">
+            Transformasi Menyeluruh
+          </span>
+          <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white">
+            Anda Pun Akan Dibekali Kemampuan
+          </h2>
+          <p class="mt-4 text-base sm:text-lg text-white/70">
+            Lima terobosan nyata yang membentuk kekuatan suara, ketangguhan batin, harmoni relasi, hingga penguasaan komunikasi nonverbal.
+          </p>
+        </div>
+
+        <div class="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-6">
+          <!-- Pillar 1 -->
+          <div class="reveal lg:col-span-3 rounded-3xl border border-white/10 bg-obsidian/70 p-7 sm:p-8 transition-all duration-300 hover:border-champagne-400/40 hover:-translate-y-1">
+            <div class="flex items-start gap-4">
+              <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-plum-600 to-plum-800 text-champagne-200 font-display text-xl font-bold shadow-lg shadow-plum-600/20">
+                1
+              </div>
+              <div>
+                <h3 class="font-display text-xl font-bold text-white">
+                  Olah Vokal, Bobot Suara &amp; Dinamika Emosi
+                </h3>
+                <p class="mt-3 text-white/75 leading-relaxed">
+                  Melepaskan hambatan aksentuasi kedaerahan, cadel, gagap. Meningkatkan kualitas bobot suara
+                  <strong class="text-champagne-200">High &amp; Low</strong>, piawai memahami takaran emosi serta tekanan
+                  <strong class="text-champagne-200">Dinamik, Nada &amp; Tempo</strong>.
+                </p>
+                <div class="mt-4 flex flex-wrap gap-2">
+                  <span class="rounded-full bg-white/5 border border-white/10 px-3 py-1 text-xs text-champagne-300">High &amp; Low Voice</span>
+                  <span class="rounded-full bg-white/5 border border-white/10 px-3 py-1 text-xs text-champagne-300">Dinamik, Nada &amp; Tempo</span>
+                  <span class="rounded-full bg-white/5 border border-white/10 px-3 py-1 text-xs text-champagne-300">Bebas Hambatan Bicara</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div class="reveal reveal-delay-1 lg:col-span-3 rounded-3xl border border-white/10 bg-obsidian/70 p-7 sm:p-8 transition-all duration-300 hover:border-champagne-400/40 hover:-translate-y-1">
+            <div class="flex items-start gap-4">
+              <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-plum-600 to-plum-800 text-champagne-200 font-display text-xl font-bold shadow-lg shadow-plum-600/20">
+                2
+              </div>
+              <div>
+                <h3 class="font-display text-xl font-bold text-white">
+                  Penyembuhan Luka Batin &amp; Mental Baja
+                </h3>
+                <p class="mt-3 text-white/75 leading-relaxed">
+                  Menyembuhkan luka batin masa lalu dan memperkuat mental dari berbagai tekanan emosional,
+                  sehingga Anda semakin mengenal diri dan memiliki <strong class="text-champagne-200">kepercayaan diri yang tak tergoyahkan</strong>.
+                </p>
+                <div class="mt-4 flex flex-wrap gap-2">
+                  <span class="rounded-full bg-white/5 border border-white/10 px-3 py-1 text-xs text-champagne-300">Emotional Healing</span>
+                  <span class="rounded-full bg-white/5 border border-white/10 px-3 py-1 text-xs text-champagne-300">Self-Awareness</span>
+                  <span class="rounded-full bg-white/5 border border-white/10 px-3 py-1 text-xs text-champagne-300">Unshakable Confidence</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div class="reveal lg:col-span-2 rounded-3xl border border-white/10 bg-obsidian/70 p-7 transition-all duration-300 hover:border-champagne-400/40 hover:-translate-y-1">
+            <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-plum-600 to-plum-800 text-champagne-200 font-display text-xl font-bold shadow-lg shadow-plum-600/20">
+              3
+            </div>
+            <h3 class="mt-5 font-display text-xl font-bold text-white">
+              Harmoni Komunikasi Sehari-hari
+            </h3>
+            <p class="mt-3 text-white/75 leading-relaxed">
+              Melepaskan konflik komunikasi sehari-hari — apakah dengan <strong class="text-white">pasangan</strong>,
+              <strong class="text-white">orang tua dan mertua</strong>, <strong class="text-white">atasan dan bawahan</strong>, hingga <strong class="text-white">rekan kerja</strong>.
+            </p>
+          </div>
+
+          <!-- Pillar 4 -->
+          <div class="reveal reveal-delay-1 lg:col-span-2 rounded-3xl border border-white/10 bg-obsidian/70 p-7 transition-all duration-300 hover:border-champagne-400/40 hover:-translate-y-1">
+            <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-plum-600 to-plum-800 text-champagne-200 font-display text-xl font-bold shadow-lg shadow-plum-600/20">
+              4
+            </div>
+            <h3 class="mt-5 font-display text-xl font-bold text-white">
+              Kekuatan Mata Dominan
+            </h3>
+            <p class="mt-3 text-white/75 leading-relaxed">
+              Menguasai seni memengaruhi orang lain hanya lewat <strong class="text-champagne-200">kekuatan mata dominan</strong> untuk membangun otoritas dan daya pikat instan.
+            </p>
+          </div>
+
+          <!-- Pillar 5 -->
+          <div class="reveal reveal-delay-2 md:col-span-2 lg:col-span-2 rounded-3xl border border-champagne-400/25 bg-gradient-to-b from-plum-900/35 to-obsidian/90 p-7 transition-all duration-300 hover:border-champagne-400/60 hover:-translate-y-1">
+            <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-champagne-400 to-champagne-500 text-obsidian font-display text-xl font-bold shadow-lg">
+              5
+            </div>
+            <h3 class="mt-5 font-display text-xl font-bold text-white">
+              Membaca Karakter Lewat Tatapan Mata
+            </h3>
+            <p class="mt-3 text-white/80 leading-relaxed">
+              Membaca karakter lawan bicara tanpa banyak bertanya, cukup dengan menatap matanya.
+              <span class="block mt-2 text-champagne-300 font-medium">
+                Ini bukan hipnotis. Ini seni komunikasi nonverbal yang jarang diajarkan.
+              </span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Philosophy Quote Banner -->
+        <div class="reveal mt-14 rounded-3xl border border-champagne-400/30 bg-gradient-to-r from-plum-900/70 via-plum-800/50 to-plum-900/70 p-8 sm:p-12 text-center shadow-2xl">
+          <svg class="mx-auto h-9 w-9 text-champagne-400/80" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" />
+          </svg>
+          <p class="mx-auto mt-5 max-w-4xl font-display italic text-xl sm:text-2xl lg:text-3xl leading-relaxed text-white">
+            “Ingat selalu, kekuatan komunikasi — apakah Orasi, Presentasi dan bicara sehari-hari — bukan hanya pada kata yang terucap,
+            melainkan pada <span class="text-champagne-300 underline decoration-champagne-400/50 underline-offset-4">rasa</span> yang Anda ungkap pada setiap kata yang terucap maupun yang Anda pikirkan.”
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHEDULE, INVESTMENT & REGISTRATION SECTION -->
+    <section id="jadwal" class="relative bg-ivory text-obsidian py-20 sm:py-28">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-3xl text-center reveal">
+          <span class="inline-block rounded-full bg-plum-600/10 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-plum-700">
+            Catat Tanggalnya
+          </span>
+          <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-obsidian">
+            Soul of Speaking for Magnetic Communication
+          </h2>
+          <p class="mt-3 text-base sm:text-lg text-obsidian/70">
+            Dua hari penuh praktik intensif untuk mengubah cara Anda berbicara dan membawa pengaruh.
+          </p>
+        </div>
+
+        <div id="daftar" class="mt-14 grid gap-8 lg:grid-cols-12 items-stretch">
+          <!-- Left: Event Details & Investment Ticket -->
+          <div class="reveal lg:col-span-6 flex flex-col justify-between rounded-[2rem] bg-gradient-to-br from-plum-800 via-plum-900 to-obsidian p-8 sm:p-10 text-white shadow-2xl">
+            <div>
+              <div class="flex items-center justify-between gap-4 border-b border-white/15 pb-6">
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-[0.2em] text-champagne-300">Detail Workshop</p>
+                  <h3 class="mt-1 font-display text-2xl font-bold text-white">Jadwal &amp; Investasi</h3>
+                </div>
+                <div class="h-14 w-14 overflow-hidden rounded-full bg-white p-0.5 ring-2 ring-champagne-400/50 shrink-0">
+                  <img src="assets/logo.jpg" alt="Logo The Soul of Speaking Indonesia" class="h-full w-full rounded-full object-cover" />
+                </div>
+              </div>
+
+              <div class="mt-7 space-y-5">
+                <div class="flex items-start gap-4">
+                  <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10 text-champagne-300">
+                    <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs uppercase tracking-wider text-white/60">Tanggal &amp; Jam</p>
+                    <p class="mt-0.5 text-lg font-bold text-white">19–20 Desember 2026</p>
+                    <p class="text-sm text-champagne-200">08.30–17.30 WIB</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10 text-champagne-300">
+                    <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs uppercase tracking-wider text-white/60">Lokasi Pelaksanaan</p>
+                    <p class="mt-0.5 text-lg font-bold text-white">Swiss-Belhotel Pondok Indah</p>
+                    <p class="text-sm text-white/75">Jakarta</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-4">
+                  <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10 text-champagne-300">
+                    <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="text-xs uppercase tracking-wider text-white/60">Investasi</p>
+                    <p class="mt-0.5 font-display text-3xl sm:text-4xl font-bold text-champagne-300">
+                      Rp3.690.000
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bank Mandiri Transfer Box -->
+            <div class="mt-8 rounded-2xl border border-champagne-400/30 bg-black/30 p-5">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <p class="text-xs font-semibold uppercase tracking-wider text-champagne-300">Transfer Pembayaran • Bank Mandiri</p>
+                  <p id="rek-number" class="mt-1 font-mono text-xl sm:text-2xl font-bold tracking-wider text-white">
+                    1270077897237
+                  </p>
+                  <p class="mt-0.5 text-sm text-white/80">
+                    a/n <strong class="text-white">The Soul Speaking Indonesia</strong>
+                  </p>
+                </div>
+                <button
+                  id="copy-rek-btn"
+                  type="button"
+                  data-rek="1270077897237"
+                  class="inline-flex items-center gap-2 rounded-xl border border-champagne-400/40 bg-champagne-400/15 px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-champagne-200 transition-all hover:bg-champagne-400 hover:text-obsidian"
+                >
+                  <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                  </svg>
+                  <span id="copy-rek-label">Salin No. Rekening</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Registration Form & Direct WhatsApp -->
+          <div class="reveal reveal-delay-2 lg:col-span-6 rounded-[2rem] border border-obsidian/10 bg-white p-8 sm:p-10 shadow-xl">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-600/10 text-emerald-700">
+                <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2.016 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.313-4.984-4.359-5.141-4.563-.156-.203-1.234-1.641-1.234-3.125 0-1.484.781-2.219 1.063-2.516.281-.297.609-.375.813-.375.203 0 .406.016.578.016.188 0 .438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.516-.156.141-.313.297-.141.594.172.297.781 1.281 1.672 2.078 1.156 1.031 2.125 1.344 2.422 1.5.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.141.266.109 1.719.813 2.016.953.297.141.484.219.563.344.078.125.078.734-.172 1.438z" />
+                </svg>
+              </span>
+              <div>
+                <p class="text-xs font-bold uppercase tracking-[0.18em] text-plum-700">Pendaftaran Resmi</p>
+                <h3 class="font-display text-2xl font-bold text-obsidian">Daftar via WhatsApp</h3>
+              </div>
+            </div>
+
+            <p class="mt-4 text-sm sm:text-base text-obsidian/70 leading-relaxed">
+              Isi formulir singkat di bawah ini untuk langsung terhubung ke WhatsApp pendaftaran resmi kami di
+              <strong class="text-obsidian">08813012011</strong>.
+            </p>
+
+            <form id="wa-registration-form" class="mt-6 space-y-4">
+              <div>
+                <label for="reg-name" class="block text-sm font-semibold text-obsidian">Nama Lengkap <span class="text-plum-600">*</span></label>
+                <input
+                  id="reg-name"
+                  name="name"
+                  type="text"
+                  required
+                  placeholder="Contoh: Budi Santoso"
+                  class="mt-1.5 w-full rounded-xl border border-obsidian/15 bg-ivory/70 px-4 py-3 text-sm text-obsidian placeholder:text-obsidian/40 focus:border-plum-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-plum-600/20"
+                />
+              </div>
+
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div>
+                  <label for="reg-phone" class="block text-sm font-semibold text-obsidian">No. WhatsApp Anda <span class="text-plum-600">*</span></label>
+                  <input
+                    id="reg-phone"
+                    name="phone"
+                    type="tel"
+                    required
+                    placeholder="0812xxxxxxxx"
+                    class="mt-1.5 w-full rounded-xl border border-obsidian/15 bg-ivory/70 px-4 py-3 text-sm text-obsidian placeholder:text-obsidian/40 focus:border-plum-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-plum-600/20"
+                  />
+                </div>
+                <div>
+                  <label for="reg-city" class="block text-sm font-semibold text-obsidian">Domisili / Kota</label>
+                  <input
+                    id="reg-city"
+                    name="city"
+                    type="text"
+                    placeholder="Contoh: Jakarta Selatan"
+                    class="mt-1.5 w-full rounded-xl border border-obsidian/15 bg-ivory/70 px-4 py-3 text-sm text-obsidian placeholder:text-obsidian/40 focus:border-plum-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-plum-600/20"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label for="reg-goal" class="block text-sm font-semibold text-obsidian">Harapan Mengikuti Workshop (Opsional)</label>
+                <textarea
+                  id="reg-goal"
+                  name="goal"
+                  rows="2"
+                  placeholder="Contoh: Ingin percaya diri saat sambutan & mengolah intonasi suara"
+                  class="mt-1.5 w-full rounded-xl border border-obsidian/15 bg-ivory/70 px-4 py-3 text-sm text-obsidian placeholder:text-obsidian/40 focus:border-plum-600 focus:bg-white focus:outline-none focus:ring-2 focus:ring-plum-600/20"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full inline-flex items-center justify-center gap-3 rounded-xl bg-gradient-to-r from-plum-600 to-plum-700 px-6 py-4 text-base font-bold text-white shadow-lg shadow-plum-600/25 transition-all duration-300 hover:brightness-110 hover:-translate-y-0.5"
+              >
+                <span>Kirim Pendaftaran ke WhatsApp</span>
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </button>
+            </form>
+
+            <div class="mt-5 pt-5 border-t border-obsidian/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <span class="text-xs text-obsidian/65">Atau langsung hubungi admin via WhatsApp:</span>
+              <a
+                href="https://wa.me/628813012011?text=Halo%20Admin%20The%20Soul%20of%20Speaking%20Indonesia%2C%20saya%20ingin%20mendaftar%20Workshop%20Soul%20of%20Speaking%20for%20Magnetic%20Communication%20(19%E2%80%9320%20Desember%202026)."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2 rounded-full bg-emerald-600 px-5 py-2.5 text-sm font-bold text-white shadow-md transition-all hover:bg-emerald-700"
+              >
+                <span>WhatsApp: 08813012011</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-obsidian border-t border-white/10 py-14 text-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col items-center text-center">
+        <div class="h-20 w-20 overflow-hidden rounded-full bg-white p-0.5 ring-2 ring-champagne-400/40 shadow-xl">
+          <img src="assets/logo.jpg" alt="Logo The Soul of Speaking Indonesia" class="h-full w-full rounded-full object-cover" />
+        </div>
+
+        <p class="mt-6 font-display italic text-2xl sm:text-3xl text-champagne-200 max-w-2xl">
+          “Ubah cara bicaramu, jika ingin mengubah hidupmu.”
+        </p>
+
+        <p class="mt-4 text-sm text-white/65">
+          Workshop Soul of Speaking for Magnetic Communication • 19–20 Desember 2026 • Swiss-Belhotel Pondok Indah, Jakarta
+        </p>
+
+        <div class="mt-8 flex flex-wrap justify-center gap-6 text-sm text-white/70">
+          <a href="#refleksi" class="hover:text-champagne-300 transition-colors">Refleksi</a>
+          <a href="#metode" class="hover:text-champagne-300 transition-colors">Teknik 5M &amp; 3T</a>
+          <a href="#kemampuan" class="hover:text-champagne-300 transition-colors">Kemampuan</a>
+          <a href="#daftar" class="hover:text-champagne-300 transition-colors">Pendaftaran</a>
+        </div>
+
+        <p class="mt-8 text-xs text-white/40">
+          &copy; 2026 The Soul of Speaking Indonesia. Seluruh hak cipta dilindungi.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="pointer-events-none fixed bottom-6 left-1/2 z-50 -translate-x-1/2 translate-y-4 opacity-0 transition-all duration-300"
+  >
+    <div class="flex items-center gap-2.5 rounded-full border border-champagne-400/40 bg-charcoal/95 px-5 py-3 text-sm font-medium text-white shadow-2xl backdrop-blur-md">
+      <svg class="h-4 w-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+      </svg>
+      <span id="toast-message">Nomor rekening berhasil disalin</span>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

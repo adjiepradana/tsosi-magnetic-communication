@@ -1,0 +1,127 @@
+/* Custom visual polish & animations complementing Tailwind CSS */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: #0e090d;
+  color: #f8f3ef;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Subtle ambient spotlight & grain texture */
+.hero-spotlight {
+  background:
+    radial-gradient(ellipse 75% 55% at 50% 0%, rgba(145, 27, 84, 0.36) 0%, rgba(145, 27, 84, 0.08) 48%, transparent 78%),
+    radial-gradient(circle at 85% 30%, rgba(212, 163, 115, 0.12) 0%, transparent 45%),
+    radial-gradient(circle at 12% 75%, rgba(145, 27, 84, 0.18) 0%, transparent 50%);
+}
+
+.plum-glow {
+  box-shadow: 0 24px 65px -15px rgba(145, 27, 84, 0.42), 0 0 0 1px rgba(212, 163, 115, 0.14);
+}
+
+.card-glass {
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.015) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.card-glass-light {
+  background: linear-gradient(160deg, #ffffff 0%, #fcf8f5 100%);
+}
+
+/* Animated voice / acoustic bars for hero & vocal section */
+@keyframes wavePulse {
+  0%, 100% {
+    transform: scaleY(0.32);
+    opacity: 0.5;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.voice-bar {
+  transform-origin: center;
+  animation: wavePulse 1.8s ease-in-out infinite;
+}
+
+.voice-bar:nth-child(2n) {
+  animation-duration: 1.45s;
+  animation-delay: 0.2s;
+}
+
+.voice-bar:nth-child(3n) {
+  animation-duration: 2.1s;
+  animation-delay: 0.45s;
+}
+
+.voice-bar:nth-child(4n) {
+  animation-duration: 1.65s;
+  animation-delay: 0.7s;
+}
+
+/* Slow magnetic pulse ring around logo / focal badge */
+@keyframes magneticPulse {
+  0% {
+    transform: scale(0.96);
+    opacity: 0.55;
+  }
+  70% {
+    transform: scale(1.16);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.16);
+    opacity: 0;
+  }
+}
+
+.magnetic-ring {
+  animation: magneticPulse 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* Scroll reveal states */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 90ms; }
+.reveal-delay-2 { transition-delay: 180ms; }
+.reveal-delay-3 { transition-delay: 270ms; }
+.reveal-delay-4 { transition-delay: 360ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .voice-bar,
+  .magnetic-ring {
+    animation: none;
+  }
+}
+
+/* Selection color */
+::selection {
+  background-color: #911b54;
+  color: #ffffff;
+}
